@@ -94,7 +94,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.bluetooth.audio-V3-ndk_stock",
-    stem: "android.hardware.bluetooth.audio-V3-ndk",
     owner: "motorola",
     strip: {
         none: true,
@@ -102,7 +101,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-V3-ndk.so",
+                "proprietary/vendor/lib64/android.hardware.bluetooth.audio-V3-ndk_stock.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -14671,7 +14670,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libtensorflowlite_c_stock",
-    stem: "libtensorflowlite_c",
     owner: "motorola",
     strip: {
         none: true,
@@ -14679,7 +14677,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libtensorflowlite_c.so",
+                "proprietary/vendor/lib64/libtensorflowlite_c_stock.so",
             ],
             shared_libs: [
                 "libm",
@@ -15237,7 +15235,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwifi-hal_stock",
-    stem: "libwifi-hal",
     owner: "motorola",
     strip: {
         none: true,
@@ -15245,7 +15242,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libwifi-hal.so",
+                "proprietary/vendor/lib64/libwifi-hal_stock.so",
             ],
             shared_libs: [
                 "libcld80211",
@@ -16955,7 +16952,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth.audio-V2-ndk_stock",
-    stem: "vendor.qti.hardware.bluetooth.audio-V2-ndk",
     owner: "motorola",
     strip: {
         none: true,
@@ -16963,7 +16959,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-ndk.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth.audio-V2-ndk_stock.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -16982,7 +16978,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_audio@2.0_stock",
-    stem: "vendor.qti.hardware.bluetooth_audio@2.0",
     owner: "motorola",
     strip: {
         none: true,
@@ -16990,7 +16985,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_audio@2.0.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_audio@2.0_stock.so",
             ],
             shared_libs: [
                 "libhidlbase",
@@ -17011,7 +17006,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bluetooth_audio@2.1_stock",
-    stem: "vendor.qti.hardware.bluetooth_audio@2.1",
     owner: "motorola",
     strip: {
         none: true,
@@ -17019,7 +17013,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_audio@2.1.so",
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_audio@2.1_stock.so",
             ],
             shared_libs: [
                 "vendor.qti.hardware.bluetooth_audio@2.0_stock",
@@ -20139,12 +20133,11 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.wifi-service_stock",
-    stem: "android.hardware.wifi-service",
     owner: "motorola",
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.wifi-service",
+                "proprietary/vendor/bin/hw/android.hardware.wifi-service_stock",
             ],
             shared_libs: [
                 "libbase",
