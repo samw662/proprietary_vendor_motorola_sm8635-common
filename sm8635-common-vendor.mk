@@ -615,7 +615,7 @@ PRODUCT_PACKAGES += \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
     libsdmextension \
-    libsensorndkbridge \
+    libsensorndkbridge_stock \
     libsensorslog \
     libshsc \
     libsnapdragoncolor-manager \

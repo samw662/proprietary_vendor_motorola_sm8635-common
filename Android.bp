@@ -67,7 +67,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.frameworks.sensorservice-V1-ndk_stock",
-    stem: "android.frameworks.sensorservice-V1-ndk",
     owner: "motorola",
     strip: {
         none: true,
@@ -75,7 +74,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk.so",
+                "proprietary/vendor/lib64/android.frameworks.sensorservice-V1-ndk_stock.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -6211,7 +6210,7 @@ cc_prebuilt_library_shared {
                 "libeva",
                 "libsynx",
                 "libmot_afd",
-                "libsensorndkbridge",
+                "libsensorndkbridge_stock",
                 "libmotcameramodulemonitor",
                 "libmotoisdataqueue",
                 "libz",
@@ -11130,7 +11129,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libsysutils",
-                "libsensorndkbridge",
+                "libsensorndkbridge_stock",
                 "libqmimotext",
                 "liblog",
                 "libqsap_sdk",
@@ -14384,7 +14383,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libsensorndkbridge",
+    name: "libsensorndkbridge_stock",
     owner: "motorola",
     strip: {
         none: true,
@@ -14392,7 +14391,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libsensorndkbridge.so",
+                "proprietary/vendor/lib64/libsensorndkbridge_stock.so",
             ],
             shared_libs: [
                 "libbase",
