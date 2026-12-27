@@ -539,7 +539,6 @@ PRODUCT_PACKAGES += \
     libpdnotifier \
     libperipheral_client \
     libportrait_repair_ppl3_ocl \
-    libprotobuf-cpp-full-21.7 \
     libqc2audio_base \
     libqc2audio_basecodec \
     libqc2audio_core \
