@@ -194,7 +194,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
     aidl_hdcp_interface-V1-ndk \
-    android.frameworks.sensorservice@1.0 \
     android.hardware.bluetooth.audio-V3-ndk_stock \
     btaudio_offload_if \
     c2.dolby.client \
