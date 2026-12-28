@@ -576,6 +576,7 @@ PRODUCT_PACKAGES += \
     libqdcm-json-mode-parser \
     libqdi \
     libqdpr \
+    libqisl \
     libqmi \
     libqmi_cci \
     libqmi_client_helper \
