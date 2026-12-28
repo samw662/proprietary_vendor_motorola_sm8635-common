@@ -14651,7 +14651,7 @@ cc_prebuilt_library_shared {
                 "libdisplaydebug",
                 "libsdm-color",
                 "libbinder",
-                "libtinyxml2",
+                "libtinyxml2_1",
                 "libsdmutils",
                 "libdrm",
                 "libdigital-dimming",
