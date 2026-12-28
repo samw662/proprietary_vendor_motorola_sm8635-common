@@ -372,6 +372,8 @@ PRODUCT_PACKAGES += \
     libDxHdcp_ext \
     libEvrcSwCodec \
     libFlacSwDec \
+    libGPreqcancel \
+    libGPreqcancel_svc \
     libOpenCL \
     libOpenCL_adreno \
     libPeripheralStateUtils \
@@ -459,6 +461,7 @@ PRODUCT_PACKAGES += \
     libdpmqmihal \
     libdpps \
     libdrmfs \
+    libdrmtime \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
@@ -468,6 +471,7 @@ PRODUCT_PACKAGES += \
     libfastcvopt \
     libfeutils \
     libgps.utils \
+    libgpt \
     libgpudataproducer \
     libgsl \
     libgui_ctwo \
@@ -526,6 +530,7 @@ PRODUCT_PACKAGES += \
     libopencv \
     libopencv3a \
     libopestriping \
+    libops \
     libos \
     libpdmapper \
     libpdnotifier \
@@ -597,6 +602,7 @@ PRODUCT_PACKAGES += \
     libril-legacy \
     librilqmimiscservices \
     librmsclib1 \
+    librpmb \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -614,6 +620,8 @@ PRODUCT_PACKAGES += \
     libsns_direct_channel_stub \
     libsnsapi \
     libspatializerparamstorage \
+    libspl \
+    libssd \
     libsynx \
     libsystem_health_mon \
     libtaautoload \
