@@ -414,6 +414,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_turbo_hdr_raw_portrait \
     libarcsoft_turbo_motion_capture_raw \
     libarcsoftpostprocservice \
+    libbacklight-calib \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
