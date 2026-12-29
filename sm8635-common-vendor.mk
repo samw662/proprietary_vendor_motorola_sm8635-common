@@ -103,6 +103,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.qti.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2@1.0-service.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2audio@1.0-service.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.qti.qspmhal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal-service.rc \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.tsa.hdcp-IHDCPInterface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.tsa.hdcp-IHDCPInterface.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/lowi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/lowi.conf \
@@ -594,6 +595,7 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqsap_sdk \
     libqseed3 \
+    libqsh \
     libqshcamera \
     libqsocket \
     libqspm-mem-utils-vendor \
@@ -622,8 +624,11 @@ PRODUCT_PACKAGES += \
     libshsc \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
+    libsns_device_mode_stub \
     libsns_direct_channel_stub \
     libsnsapi \
+    libsnsdiaglog \
+    libsnsutils \
     libspatializerparamstorage \
     libspl \
     libssd \
@@ -900,6 +905,7 @@ PRODUCT_PACKAGES += \
     qti \
     rmt_storage \
     shsusrd \
+    sscrpcd \
     ssgtzd \
     ssr_setup \
     system_dlkm_modprobe \
