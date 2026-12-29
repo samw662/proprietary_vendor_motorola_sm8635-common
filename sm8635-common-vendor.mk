@@ -80,8 +80,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/eva/facelandmark/weight_3_1.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facelandmark/weight_3_1.dat \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/eva/facelandmark/weight_3_2.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facelandmark/weight_3_2.dat \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/eva/itof/tuning_params_sensor_type_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/eva/itof/tuning_params_sensor_type_1.json \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/gnss_antenna_info.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss_antenna_info.conf \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/android.hardware.gatekeeper-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service-qti.rc \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service-qti.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/android.hardware.wifi-service_stock.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi-service_stock.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
@@ -106,6 +109,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/vendor.tsa.hdcp-IHDCPInterface.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.tsa.hdcp-IHDCPInterface.rc \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/izat.conf:$(TARGET_COPY_OUT_VENDOR)/etc/izat.conf \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/lowi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/lowi.conf \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/media_codecs_c2_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_c2_audio.xml \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/qcril_database/qcrilNr.db:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/qcrilNr.db \
@@ -125,6 +129,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/qcril_database/upgrade/other/0006_version_change_property_table_qcrilnr.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/0006_version_change_property_table_qcrilnr.sql \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/qcril_database/upgrade/other/0014_version_update_modules.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/0014_version_update_modules.sql \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql:$(TARGET_COPY_OUT_VENDOR)/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql \
+    vendor/motorola/sm8635-common/proprietary/vendor/etc/sap.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sap.conf \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/seccomp_policy/c2audio.vendor.base-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/c2audio.vendor.base-arm64.policy \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/c2audio.vendor.ext-arm64.policy \
     vendor/motorola/sm8635-common/proprietary/vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.base-arm64.policy \
@@ -341,6 +346,7 @@ PRODUCT_PACKAGES += \
     libq3dtools_adreno \
     libq3dtools_esx \
     android.hardware.bluetooth.audio-impl-qti \
+    android.hardware.gnss-aidl-impl-qti \
     audio.bluetooth_qti.default \
     camera.qcom.sm8650 \
     camera.qcom \
@@ -416,6 +422,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_turbo_motion_capture_raw \
     libarcsoftpostprocservice \
     libbacklight-calib \
+    libbatching \
     libbitmlenginev2 \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
@@ -436,6 +443,7 @@ PRODUCT_PACKAGES += \
     libcapiv2svarnnvendor \
     libcapiv2udk7vendor \
     libcapiv2uvvendor \
+    libcdfw \
     libcdsp_default_listener \
     libcdsprpc \
     libchifeature2 \
@@ -452,6 +460,7 @@ PRODUCT_PACKAGES += \
     libcpion \
     libcv_common \
     libdapparamstorage \
+    libdataitems \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
@@ -475,6 +484,9 @@ PRODUCT_PACKAGES += \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
+    libgeofencing \
+    libgnss \
+    libgnsspps \
     libgps.utils \
     libgpt \
     libgpudataproducer \
@@ -493,18 +505,36 @@ PRODUCT_PACKAGES += \
     libipebpsstriping170 \
     libipebpsstriping480 \
     libisphwsetting \
+    libizat_client_api \
+    libizat_core \
     libjpege \
     libjson \
     libkcl \
     libkernelmanager \
     libkeymasterdeviceutils \
     libkeymasterutils \
+    liblbs_core \
     liblistensoundmodel2vendor \
     libllvm-glnext \
     libllvm-qcom \
     libllvm-qgl \
+    libloc_api_v02 \
+    libloc_api_wds \
     libloc_base_util \
+    libloc_core \
+    libloc_eng_hub \
     libloc_mq_client \
+    libloc_qwes_iface \
+    libloc_ril_client \
+    libloc_util \
+    liblocation_api \
+    liblocation_api_msg \
+    liblocation_client_api \
+    liblocation_integration_api \
+    liblocation_qesdk \
+    liblocationservice \
+    liblocationservice_glue \
+    liblocdiagiface \
     liblog_vendor \
     liblowi_client \
     liblowi_common \
@@ -632,6 +662,7 @@ PRODUCT_PACKAGES += \
     libspatializerparamstorage \
     libspl \
     libssd \
+    libsynergy_loc_api \
     libsynx \
     libsystem_health_mon \
     libtaautoload \
@@ -656,9 +687,11 @@ PRODUCT_PACKAGES += \
     libwfdhdcpservice_proprietary \
     libwfdutils_proprietary \
     libwifi-hal_stock \
+    libwifiobserver \
     libwms \
     libwqe \
     libxml \
+    libxtadapter \
     motorola.hardware.camera.desktop@1.0 \
     motorola.hardware.camera.desktop@2.0 \
     qcrilInterfaces \
@@ -680,6 +713,7 @@ PRODUCT_PACKAGES += \
     qcrilNr_aidl_UimRemoteServer \
     qcrilNr_aidl_UimService \
     qcrilNr_aidl_common \
+    qcril_client \
     qcrild_libqcrilnr \
     qcrild_libqcrilnrutils \
     qti.video.utils.videobufferlayout \
@@ -713,6 +747,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.factoryservice-V1-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
     vendor.qti.diaghal@1.0 \
+    vendor.qti.gnss-V5-ndk \
+    vendor.qti.gnss-service \
     vendor.qti.hardware.bluetooth.audio-V2-ndk_stock \
     vendor.qti.hardware.bluetooth_audio@2.0_stock \
     vendor.qti.hardware.bluetooth_audio@2.1_stock \
@@ -847,6 +883,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.uceaidlservice-V1-java \
     vendor.qti.imsdatachannel \
     ImsRtpService-aidl.xml \
+    android.hardware.gnss-aidl-service-qti.xml \
     android.hardware.security.keymint-service-qti.xml \
     c2_manifest_vendor_audio.xml \
     com.motorola.hardware.display.panel-service.xml \
@@ -860,6 +897,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.postproc-impl.xml \
     vendor.qti.camera.provider.xml \
+    vendor.qti.gnss-service.xml \
     vendor.qti.hardware.qseecom@1.0-service.xml \
     vendor.qti.hardware.secureprocessor.xml \
     vendor.qti.ims.factoryaidlservice.xml \
@@ -874,6 +912,7 @@ PRODUCT_PACKAGES += \
     dpmQmiMgr \
     dspservice \
     android.hardware.gatekeeper-service-qti \
+    android.hardware.gnss-aidl-service-qti \
     android.hardware.security.keymint-service-qti \
     android.hardware.wifi-service_stock \
     com.motorola.hardware.display.panel-service \
