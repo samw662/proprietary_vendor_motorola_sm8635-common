@@ -7699,6 +7699,34 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libWlanServiceJni",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libWlanServiceJni.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libbinder_ndk",
+                "vendor.qti.hardware.data.iwlandata-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "lib_bt_lhdc",
     owner: "motorola",
     strip: {

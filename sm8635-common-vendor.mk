@@ -181,7 +181,106 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8635-common/proprietary/vendor/gpu/kbc/unified_kbcs_32.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_32.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/gpu/kbc/unified_kbcs_64.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_64.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b68v04s12n52.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b68v04s12n52.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b68v04s12n53.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b68v04s12n53.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n02.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n02.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n03.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n03.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n04.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n04.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n06.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n06.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n07.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n07.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n12.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n12.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n13.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n13.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n14.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n14.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n15.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n15.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n16.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n16.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n17.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n17.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n18.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n18.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n19.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n19.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n20.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n20.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n21.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n21.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n22.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n22.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n23.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n23.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n24.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n24.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n25.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n25.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n26.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n26.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n27.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n27.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n28.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n28.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n29.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n29.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n30.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n30.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n35.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n35.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n36.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n36.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n37.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n37.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n38.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n38.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n39.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n39.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n40.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n40.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n43.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n43.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n44.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n44.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n45.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n45.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n46.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n46.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n47.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n47.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n48.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n48.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n49.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n49.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n50.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n50.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n51.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n51.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n54.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n54.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n55.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n55.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n56.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n56.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n57.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n57.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n58.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n58.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n59.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n59.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n60.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n60.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n61.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n61.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm3b73v04s12n62.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm3b73v04s12n62.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a68v08s12n52.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a68v08s12n52.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a68v08s12n53.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a68v08s12n53.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n02.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n02.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n03.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n03.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n04.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n04.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n06.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n06.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n07.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n07.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n12.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n12.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n13.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n13.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n14.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n14.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n15.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n15.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n16.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n16.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n17.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n17.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n18.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n18.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n19.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n19.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n20.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n20.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n21.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n21.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n22.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n22.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n23.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n23.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n24.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n24.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n25.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n25.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n26.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n26.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n27.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n27.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n28.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n28.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n29.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n29.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n30.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n30.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n35.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n35.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n36.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n36.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n37.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n37.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n38.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n38.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n39.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n39.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n40.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n40.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n43.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n43.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n44.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n44.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n45.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n45.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n46.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n46.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n47.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n47.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n48.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n48.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n49.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n49.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n50.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n50.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n51.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n51.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n54.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n54.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n55.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n55.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n56.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n56.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n57.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n57.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n58.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n58.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n59.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n59.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n60.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n60.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n61.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n61.bin \
+    vendor/motorola/sm8635-common/proprietary/vendor/lib64/bm4a73v08s12n62.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/bm4a73v08s12n62.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/lib64/camera/bitmlconfig_sm8635.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig_sm8635.bin \
     vendor/motorola/sm8635-common/proprietary/vendor/lib64/camera/com.qti.tuned.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.bin \
@@ -397,6 +496,7 @@ PRODUCT_PACKAGES += \
     libSnpeHtpPrepare \
     libSnpeHtpV73Stub \
     libVoiceSdk \
+    libWlanServiceJni \
     lib_bt_lhdc \
     liba2d_helper \
     libadm \
