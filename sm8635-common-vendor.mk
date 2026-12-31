@@ -728,6 +728,7 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqsap_sdk \
     libqseed3 \
+    libqsegnet \
     libqsh \
     libqshcamera \
     libqsocket \
