@@ -541,12 +541,14 @@ PRODUCT_PACKAGES += \
     libcamxexternalformatutils \
     libcamxfdengine \
     libcamxhwnodecontext \
+    libcamxifestriping \
     libcamximageformatutils \
     libcamxncsdatafactory \
     libcamxqsatalgo \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
+    libcamxswprocessalgo \
     libcamxtintlessalgo \
     libcapiv2svacnnvendor \
     libcapiv2svarnnvendor \
@@ -780,6 +782,7 @@ PRODUCT_PACKAGES += \
     libssd \
     libsynergy_loc_api \
     libsynx \
+    libtfestriping \
     libsystem_health_mon \
     libtaautoload \
     libtensorflowlite_c_stock \
