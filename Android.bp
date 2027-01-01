@@ -23107,7 +23107,7 @@ cc_prebuilt_binary {
                 "libjsoncpp",
                 "libselinux",
                 "libshsc",
-                "vendor.qti.hardware.bttpi-V3-ndk",
+                "//vendor/motorola/ctwo:vendor.qti.hardware.bttpi-V3-ndk",
                 "libprotobuf-cpp-full-21.7",
                 "libz",
                 "libcrypto",
